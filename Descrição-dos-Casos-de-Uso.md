@@ -9,9 +9,8 @@
 | **Fluxo secundário [FS02]** | 1. Caso o elevador mais próximo esteja se afastando do andar onde foi chamado, o sistema chamará outro elevador próximo. |
 
 # UC-02 - Selecionar andar
-| **Campo**             | **Descrição**                                                                 |
+| **Identificação**             | **UC-2 – Selecionar andar**                                                                 |
 |-----------------------|-------------------------------------------------------------------------------|
-| **Identificação**      | UC-2 – Selecionar andar                                                       |
 | **Atores**             | Usuário, Câmera, Sensor de Peso                                               |
 | **Pré-condição**       | Elevador ter sido chamado e usuário estar dentro do elevador                  |
 | **Pós-condição**       | Usuário estará no andar selecionado                                          |
