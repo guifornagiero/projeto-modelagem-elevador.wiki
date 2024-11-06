@@ -43,7 +43,7 @@
 
 | **Identificação**  | UC-07 – Pesar Carga |
 |--------------------|------------------------------------|
-| **Atores**         | Sensor de Peso, Usuário            |
+| **Atores**         | Sensor de Peso            |
 | **Pré-condição**   | Ter um usuário no elevador        |
 | **Pós-condição**   | O elevador estará liberado ou bloqueado para uso, dependendo do peso detectado. |
 | **Fluxo principal**| 1. Os usuários entram no elevador. <br> 2. O sensor calcula o peso total que está sobre o elevador. <br> 3. Caso o peso não exceda o limite de peso, o sistema do elevador continua a operação normalmente. |
