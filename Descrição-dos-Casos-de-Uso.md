@@ -7,3 +7,14 @@
 | **Fluxo principal** | 1. Usuário aperta o botão de chamar os elevadores. <br> 2. O sistema locomove o elevador mais próximo até o andar onde foi selecionado. [FS01] [FS02] <br> 3. O sistema abre a porta do elevador. <br> 4. Usuário entra no elevador. |
 | **Fluxo secundário [FS01]** | 1. Caso esteja com a porta aberta e/ou obstruída, o sistema aguarda seu fechamento para começar a locomover o elevador. |
 | **Fluxo secundário [FS02]** | 1. Caso o elevador mais próximo esteja se afastando do andar onde foi chamado, o sistema chamará outro elevador próximo. |
+
+# UC-05 - Parar elevador
+|---------------------|-----------------------------------------------------------------|
+| **Identificação**    | UC-05 – Parar Elevador                                          |
+| **Atores**           | Usuário Master                                                  |
+| **Pré-condição**     | Elevador estar ligado e funcionando normalmente                 |
+| **Pós-condição**     | Elevador para de acordo com a vontade do Master                 |
+| **Fluxo Principal**  | 1. Master dá o comando para o elevador parar.                   |
+|                     | 2. O sistema lança um aviso sonoro dentro do elevador.          |
+|                     | 3. O sistema para o elevador, independentemente do andar que estiver e se estiver em movimento. |
+|                     | 4. O elevador só volta a funcionar com o comando do Master.     |
