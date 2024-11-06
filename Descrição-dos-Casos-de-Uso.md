@@ -16,13 +16,7 @@
 | Pré-Condição        | O usuário estar dentro do elevador                                       |
 | Pós-Condição        | O elevador ficará parado até que seja destravado pelo Usuário master      |
 | **Fluxo Principal** | **Descrição**                                                             |
-| 1                   | Usuário pressiona o botão de emergência                                   |
-| 2                   | O sistema leva o elevador ao andar mais próximo abaixo do andar que ele está |
-| 3                   | O sistema abre as portas do elevador                                      |
-| 4                   | O elevador se mantém aberto enquanto o sensor de peso não estar marcando zero |
-| 5                   | O sensor de peso informa ao sistema do elevador que o elevador está vazio |
-| 6                   | O sistema fecha as portas do elevador                                     |
-| 7                   | O sistema mantém o elevador parado até ser destravado pelo usuário master |
+| 1                   | 1. Usuário pressiona o botão de emergência \n 2.O sistema leva o elevador ao andar mais próximo abaixo do andar que ele está. 3.O sistema abre as portas do elevador\n 4.O elevador se mantém aberto enquanto o sensor de peso não estar marcando zero\n5.O sensor de peso informa ao sistema do elevador que o elevador está vazio\n 6.O sistema fecha as portas do elevador\n 7.O sistema mantém o elevador parado até ser destravado pelo usuário master\n |
 
 
 
