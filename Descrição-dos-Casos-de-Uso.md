@@ -8,6 +8,24 @@
 | **Fluxo secundário [FS01]** | 1. Caso esteja com a porta aberta e/ou obstruída, o sistema aguarda seu fechamento para começar a locomover o elevador. |
 | **Fluxo secundário [FS02]** | 1. Caso o elevador mais próximo esteja se afastando do andar onde foi chamado, o sistema chamará outro elevador próximo. |
 
+# UC-02 - Selecionar andar
+| **Identificação**     | UC-2 – Selecionar andar                                        |
+|-----------------------|---------------------------------------------------------------|
+| **Atores**            | Usuário, Câmera, Sensor de Peso                               |
+| **Pré-condição**      | Elevador ter sido chamado e usuário estar dentro do elevador  |
+| **Pós-condição**      | Usuário estará no andar selecionado                          |
+| **Fluxo principal**   | 1. Ao entrar no elevador, o sistema exibe o andar atual e os andares onde o elevador vai parar no display interno. |
+|                       | 2. Usuário seleciona o andar escolhido na botoeira. [FS01]    |
+|                       | 3. O sensor de peso executa o caso de uso UC-07.              |
+|                       | 4. O sistema armazena um log da seleção de andar X.           |
+|                       | 5. O elevador fecha a porta.                                  |
+|                       | 6. O elevador inicia seu movimento até o andar selecionado. [FS02] |
+|                       | 7. O elevador chega ao seu destino e abre a porta por alguns segundos. |
+|                       | 8. O elevador fecha a porta.                                  |
+| **Fluxo secundário [FS01]** | 1. Caso o andar escolhido seja classificado como VIP, a câmera executa o caso de uso UC-08. |
+| **Fluxo secundário [FS02]** | 1. Caso o andar escolhido esteja no fluxo contrário do atual movimento do elevador, ele terminará de atender a fila de requisições antes de atender a escolha atual. |
+
+
 # UC-03 - Acionar Emergência
 
 | Identificação       | UC-03 – ACIONAR EMERGÊNCIA                                                |
