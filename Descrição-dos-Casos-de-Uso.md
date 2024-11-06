@@ -41,7 +41,7 @@
 
 # UC-07 - Pesar Carga
 
-| **Identificação**  | UC-02 – Sensor de Peso no Elevador |
+| **Identificação**  | UC-07 – Pesar Carga |
 |--------------------|------------------------------------|
 | **Atores**         | Sensor de Peso, Usuário            |
 | **Pré-condição**   | Ter um usuário no elevador        |
