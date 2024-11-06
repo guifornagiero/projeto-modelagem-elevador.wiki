@@ -20,12 +20,12 @@
 
 # UC-03 - Acionar Emergência
 
-| Identificação       | UC-03 – ACIONAR EMERGÊNCIA                                                |
+| Identificação       | UC-03 – Acionar Emergência                                                |
 |---------------------|---------------------------------------------------------------------------|
 | Atores              | Usuário, Sensor de Peso, Usuário Master                                   |
 | Pré-Condição        | O usuário estar dentro do elevador                                       |
 | Pós-Condição        | O elevador ficará parado até que seja destravado pelo Usuário master      |
-| **Fluxo Principal** | 1. Usuário pressiona o botão de emergência <br> 2.O sistema leva o elevador ao andar mais próximo abaixo do andar que ele está. <br> 3. O sistema abre as portas do elevador.<br> 4. O elevador se mantém aberto enquanto o sensor de peso não estar marcando zero<br>5. O sensor de peso informa ao sistema do elevador que o elevador está vazio<br>6. O sistema fecha as portas do elevador<br> 7. O sistema grava um log que o elevador teve uma situação de emergência <br> 8. O sistema mantém o elevador parado até ser destravado pelo usuário master |
+| **Fluxo Principal** | 1. Usuário pressiona o botão de emergência <br> 2. O sistema leva o elevador ao andar mais próximo abaixo do andar que ele está. <br> 3. O sistema abre as portas do elevador.<br> 4. O elevador se mantém aberto enquanto o sensor de peso não estar marcando zero<br>5. O sensor de peso informa ao sistema do elevador que o elevador está vazio<br>6. O sistema fecha as portas do elevador<br> 7. O sistema grava um log que o elevador teve uma situação de emergência <br> 8. O sistema mantém o elevador parado até ser destravado pelo usuário master |
 
 # UC-04 – Definir andar VIP
 
