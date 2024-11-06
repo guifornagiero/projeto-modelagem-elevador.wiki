@@ -26,7 +26,7 @@
 | **Atores**              | Usuário Master                                                |
 | **Pré-condição**        | Elevador estar ligado e funcionando normalmente               |
 | **Pós-condição**        | Elevador para de acordo com a vontade do Master               |
-| **Fluxo principal**     | 1. Master dá o comando para o elevador parar. <br> 2. O sistema lança um aviso sonoro dentro do elevador. <br> 3. O sistema para o elevador, independentemente do andar que estiver e se estiver em movimento. <br> 4. O elevador só volta a funcionar com o comando do Master. |
+| **Fluxo principal**     | 1. Master dá o comando para o elevador parar. <br> 2. O sistema lança um aviso sonoro dentro do elevador. <br> 3. O sistema para o elevador, independentemente do andar que estiver e se estiver em movimento. <br> 4. O elevador só volta a funcionar com o comando do Master. <br> 5. O sistema armazena um log da função executada.|
 
 # UC-06 – Acionar Protocolo de Incêndio
 
@@ -35,7 +35,7 @@
 | **Atores**              | Sensor de incêndio                                              |
 | **Pré-condição**        | Sensor de incêndio detectar fumaça ou acionarem o alarme de incêndio |
 | **Pós-condição**        | Elevador vai para o térreo, abre as portas até todas as pessoas saírem e aciona os bombeiros |
-| **Fluxo principal**     | 1. O sensor de incêndio detecta fumaça. [FS01] <br> 2. O sensor emite um alarme sonoro dentro do elevador. <br> 3. O elevador vai para o térreo. <br> 4. O elevador abre as portas, até que todas as pessoas evacuem. <br> 5. O sistema manda um alerta para os bombeiros. |
+| **Fluxo principal**     | 1. O sensor de incêndio detecta fumaça. [FS01] <br> 2. O sensor emite um alarme sonoro dentro do elevador. <br> 3. O elevador vai para o térreo. <br> 4. O elevador abre as portas, até que todas as pessoas evacuem. <br> 5. O sistema manda um alerta para os bombeiros. <br> 6. O sistema armazena um log da função executada.|
 | **Fluxo secundário [FS01]** | 1. O alarme de incêndio foi acionado por alguma pessoa. |
 
 
