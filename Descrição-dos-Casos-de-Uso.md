@@ -49,3 +49,14 @@
 | **Fluxo principal**| 1. O sensor calcula o peso total que está sobre o elevador. <br> 2. Caso o peso não exceda o limite de peso, o sistema do elevador continua a operação normalmente. |
 | **Fluxo secundário [FS01]** | 1. Caso o limite de peso seja excedido, o sensor comunica o sistema do elevador. <br> 2. O sistema emite um alerta visual impossibilitando o elevador de ser usado. |
 
+# UC-08 - Reconhecer VIP
+
+| **Identificação**  | UC-08 – Reconhecer VIP |
+|--------------------|------------------------|
+| **Atores**         | Câmera, Usuário        |
+| **Pré-condição**   | Ter um usuário VIP no elevador |
+| **Pós-condição**   | O elevador conduz o usuário ao andar VIP |
+| **Fluxo principal**| 1. O usuário entra no elevador. <br> 2. O usuário seleciona o andar VIP desejado. <br> 3. A câmera do elevador é ativada. <br> 4. A câmera solicita ao usuário que se aproxime para realizar o reconhecimento. <br> 5. O sistema verifica se as informações do usuário estão na base de dados. <br> 6. O sistema confirma que o usuário está registrado e permite que ele prossiga. <br> 7. O usuário é conduzido até o andar desejado. |
+| **Fluxo secundário [FS01]** | 1. Caso o usuário não seja VIP, é emitido um alerta visual informando que o acesso foi negado. |
+
+
