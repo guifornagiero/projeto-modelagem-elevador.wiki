@@ -17,4 +17,13 @@
 | **Pós-condição**        | Elevador para de acordo com a vontade do Master               |
 | **Fluxo principal**     | 1. Master dá o comando para o elevador parar. <br> 2. O sistema lança um aviso sonoro dentro do elevador. <br> 3. O sistema para o elevador, independentemente do andar que estiver e se estiver em movimento. <br> 4. O elevador só volta a funcionar com o comando do Master. |
 
+# UC-07 - Sensor de Peso no Elevador
+
+| **Identificação**  | UC-02 – Sensor de Peso no Elevador |
+|--------------------|------------------------------------|
+| **Atores**         | Sensor de Peso, Usuário            |
+| **Pré-condição**   | Ter um usuário no elevador        |
+| **Pós-condição**   | O elevador estará liberado ou bloqueado para uso, dependendo do peso detectado. |
+| **Fluxo principal**| 1. Os usuários entram no elevador. <br> 2. O sensor calcula o peso total que está sobre o elevador. <br> 3. Caso o peso não exceda o limite de peso, o sistema do elevador continua a operação normalmente. |
+| **Fluxo secundário [FS01]** | 1. Caso o limite de peso seja excedido, o sensor comunica o sistema do elevador. <br> 2. O sistema emite um alerta visual impossibilitando o elevador de ser usado. |
 
