@@ -8,6 +8,25 @@
 | **Fluxo secundário [FS01]** | 1. Caso esteja com a porta aberta e/ou obstruída, o sistema aguarda seu fechamento para começar a locomover o elevador. |
 | **Fluxo secundário [FS02]** | 1. Caso o elevador mais próximo esteja se afastando do andar onde foi chamado, o sistema chamará outro elevador próximo. |
 
+# UC-03 - Acionar Emergência
+
+| Identificação   | UC-03 – Acionar Emergência                                                                                                                                                 |
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Atores**      | Usuário, Sensor de Peso, Usuário Master                                                                                                                                    |
+| **Pré-Condição** | O usuário estar dentro do elevador                                                                                                                                        |
+| **Pós-Condição** | O elevador ficará parado até que seja destravado pelo Usuário Master                                                                                                      |
+
+| **Fluxo Principal** |                                                                                      |
+|---------------------|--------------------------------------------------------------------------------------|
+| 1.                  | Usuário pressiona o botão de emergência.                                             |
+| 2.                  | O sistema leva o elevador ao andar mais próximo abaixo do andar que ele está.        |
+| 3.                  | O sistema abre as portas do elevador.                                                |
+| 4.                  | O elevador se mantém aberto enquanto o sensor de peso não estiver marcando zero.     |
+| 5.                  | O sensor de peso informa ao sistema do elevador que o elevador está vazio.           |
+| 6.                  | O sistema fecha as portas do elevador.                                               |
+| 7.                  | O sistema mantém o elevador parado até ser destravado pelo Usuário Master.           |
+
+
 # UC-05 – Parar Elevador
 
 | **Identificação**       | UC-05 – Parar Elevador                                         |
