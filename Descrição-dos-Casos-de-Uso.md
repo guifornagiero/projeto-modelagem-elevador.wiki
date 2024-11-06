@@ -28,6 +28,14 @@
 | Pós-Condição        | O elevador ficará parado até que seja destravado pelo Usuário master      |
 | **Fluxo Principal** | 1. Usuário pressiona o botão de emergência <br> 2.O sistema leva o elevador ao andar mais próximo abaixo do andar que ele está. <br> 3. O sistema abre as portas do elevador.<br> 4. O elevador se mantém aberto enquanto o sensor de peso não estar marcando zero<br>5. O sensor de peso informa ao sistema do elevador que o elevador está vazio<br>6. O sistema fecha as portas do elevador<br> 7. O sistema grava um log que o elevador teve uma situação de emergência <br> 8. O sistema mantém o elevador parado até ser destravado pelo usuário master |
 
+#UC-04 – DEFINIR ANDAR VIP 
+
+| Identificação       | UC-04 – DEFINIR ANDAR VIP                                                  |
+|---------------------|---------------------------------------------------------------------------|
+| Atores              | Usuário Master                                                           |
+| Pré-Condição        | O usuário master estar logado                                            |
+| Pós-Condição        | O sistema guarda os andares que estão marcados como VIP                  |
+| **Fluxo Principal** | 1. O usuário master seleciona o hotel que deseja definir os andares VIP<br> 2. O usuário master define o/os andares VIP<br> 3. O usuário master clica em salvar<br> 4. O sistema guarda os andares VIP desse hotel<br> 5. O sistema registra um log que os andares foram definidos como VIP para o hotel selecionado |
 
 
 # UC-05 – Parar Elevador
