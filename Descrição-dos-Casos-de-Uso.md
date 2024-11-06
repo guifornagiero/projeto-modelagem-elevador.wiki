@@ -65,7 +65,7 @@
 | **Pré-condição**   | Ter um usuário no elevador        |
 | **Pós-condição**   | O elevador estará liberado ou bloqueado para uso, dependendo do peso detectado. |
 | **Fluxo principal**| 1. O sensor calcula o peso total que está sobre o elevador. <br> 2. Caso o peso não exceda o limite de peso, o sistema do elevador continua a operação normalmente.[FS01] |
-| **Fluxo secundário [FS01]** | 1. Caso o limite de peso seja excedido, o sensor comunica o sistema do elevador. <br> 2. O sistema emite um alerta visual impossibilitando o elevador de ser usado. <br> 2. O sistema armazena um log da função executada. |
+| **Fluxo secundário [FS01]** | 1. Caso o limite de peso seja excedido, o sensor comunica o sistema do elevador. <br> 2. O sistema emite um alerta visual impossibilitando o elevador de ser usado. <br> 3. O sistema armazena um log da função executada. |
 
 # UC-08 - Reconhecer VIP
 
