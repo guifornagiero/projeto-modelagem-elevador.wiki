@@ -42,9 +42,9 @@
 | **Identificação**       | UC-05 – Parar Elevador                                         |
 |-------------------------|---------------------------------------------------------------|
 | **Atores**              | Usuário Master                                                |
-| **Pré-condição**        | Elevador estar ligado e funcionando normalmente               |
+| **Pré-condição**        | Elevador estar ligado e funcionando normalmente e usuário master estar logado           |
 | **Pós-condição**        | Elevador para de acordo com a vontade do Master               |
-| **Fluxo principal**     | 1. Master dá o comando para o elevador parar. <br> 2. O sistema lança um aviso sonoro dentro do elevador. <br> 3. O sistema para o elevador, independentemente do andar que estiver e se estiver em movimento. <br> 4. O elevador só volta a funcionar com o comando do Master. <br> 5. O sistema armazena um log da função executada.|
+| **Fluxo principal**     | 1. Master escolhe o hotel e elevador que deseja parar.<br> 2. Master da o comando para o elevador parar. <br> 3. O sistema lança um aviso sonoro dentro do elevador. <br> 4. O sistema para o elevador, independentemente do andar que estiver e se estiver em movimento. <br> 5. O elevador só volta a funcionar com o comando do Master. <br> 6. O sistema armazena um log da função executada.|
 
 # UC-06 – Acionar Protocolo de Incêndio
 
