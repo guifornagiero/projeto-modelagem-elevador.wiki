@@ -53,8 +53,8 @@
 | **Atores**              | Sensor de incêndio                                              |
 | **Pré-condição**        | Sensor de incêndio detectar fumaça ou acionarem o alarme de incêndio |
 | **Pós-condição**        | Elevador vai para o térreo, abre as portas até todas as pessoas saírem e aciona os bombeiros |
-| **Fluxo principal**     | 1. O sensor de incêndio detecta fumaça. [FS01] <br> 2. O sensor emite um alarme sonoro dentro do elevador. <br> 3. O elevador vai para o térreo. <br> 4. O elevador abre as portas, até que todas as pessoas evacuem. <br> 5. O sistema manda um alerta para os bombeiros. <br> 6. O sistema armazena um log da função executada.|
-| **Fluxo secundário [FS01]** | 1. O alarme de incêndio foi acionado por alguma pessoa. |
+| **Fluxo principal**     | 1. O sensor de incêndio detecta fumaça. <br> 2. O sensor emite um alarme sonoro dentro do elevador. <br> 3. O elevador vai para o térreo. <br> 4. O elevador abre as portas, até que todas as pessoas evacuem. <br> 5. O sistema manda um alerta para os bombeiros. <br> 6. O sistema armazena um log da função executada.|
+
 
 
 # UC-07 - Pesar Carga
