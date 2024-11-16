@@ -1,3 +1,6 @@
+## UC-01 - Chamar elevador
+![image](https://github.com/user-attachments/assets/9f2624e6-722e-456c-901b-c7ddfeef616d)
+
 UC-05 - Parar elevador
 ![image](https://github.com/user-attachments/assets/9154caae-ae2d-4d47-aaac-9aec594bfe3d)
 
