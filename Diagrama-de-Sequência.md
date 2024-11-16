@@ -13,5 +13,5 @@
 # UC-05 - Parar elevador
 ![image](https://github.com/user-attachments/assets/6d44e4a8-3294-47ab-83eb-b2e3037ab18f)
 
-UC-06 - Acionar Protocolo de Incêndio
+# UC-06 - Acionar Protocolo de Incêndio
 ![image](https://github.com/user-attachments/assets/d38bcd87-da99-4ebe-83ea-5c50b64d3d9e)
