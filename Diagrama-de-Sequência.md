@@ -7,8 +7,8 @@
 # UC-03 - Acionar Emergência
 <img width="1078" alt="Screenshot 2024-11-16 at 5 18 00 PM" src="https://github.com/user-attachments/assets/ba0e0519-ec12-46d3-acfe-686e69c228de">
 
-UC-05 - Parar elevador
-![image](https://github.com/user-attachments/assets/9154caae-ae2d-4d47-aaac-9aec594bfe3d)
+# UC-05 - Parar elevador
+![image](https://github.com/user-attachments/assets/6d44e4a8-3294-47ab-83eb-b2e3037ab18f)
 
 UC-06 - Acionar Protocolo de Incêndio
 ![image](https://github.com/user-attachments/assets/d38bcd87-da99-4ebe-83ea-5c50b64d3d9e)
