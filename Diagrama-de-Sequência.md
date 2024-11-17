@@ -17,10 +17,11 @@
 ![image](https://github.com/user-attachments/assets/a2e10ba2-132c-4571-9e18-5b21e06d8673)
 
 # UC-07 - Pesar Carga
-![image](https://github.com/user-attachments/assets/c45045cd-bef2-4791-8d2a-b8378bf0218d)
+![image](https://github.com/user-attachments/assets/b9bb773f-45e6-490c-aa07-d9ea50304fbf)
 
 # UC-08 - Reconhecer VIP
-![image](https://github.com/user-attachments/assets/c6a3da83-06c9-4de2-8a78-94cd981a5801)
+![image](https://github.com/user-attachments/assets/66b11c5d-6424-42d5-93f4-4cab1a69cfe6)
+
 
 
 
