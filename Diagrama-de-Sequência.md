@@ -15,3 +15,8 @@
 
 # UC-06 - Acionar Protocolo de Incêndio
 ![image](https://github.com/user-attachments/assets/a2e10ba2-132c-4571-9e18-5b21e06d8673)
+
+# UC-07 - Pesar Carga
+![Diagrama sem nome](https://github.com/user-attachments/assets/f8986c23-826b-42d5-b193-b30131af37a2)
+-07 - Pesar Carga
+
