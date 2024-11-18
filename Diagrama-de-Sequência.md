@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/9f2624e6-722e-456c-901b-c7ddfeef616d)
 
 # UC-02 - Selecionar andar
-![uc-02 drawio](https://github.com/user-attachments/assets/368e61d0-2857-4823-a602-e5d74d89eec7)
+![uc-02 drawio (1)](https://github.com/user-attachments/assets/1b585e7f-e153-42de-b439-422767ed4660)
 
 # UC-03 - Acionar Emergência
 <img width="1078" alt="Screenshot 2024-11-16 at 5 18 00 PM" src="https://github.com/user-attachments/assets/ba0e0519-ec12-46d3-acfe-686e69c228de">
