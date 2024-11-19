@@ -20,9 +20,7 @@
 ![image](https://github.com/user-attachments/assets/3b8a7f8d-1709-47b6-b9e0-8b1253a41506)
 
 # UC-08 - Reconhecer VIP
-![image](https://github.com/user-attachments/assets/7d35aec6-e406-45fc-a55c-58b14b90fca7)
-
-
+![image](https://github.com/user-attachments/assets/c2439702-efd2-42fd-8815-d14ee749d9bf)
 
 
 
