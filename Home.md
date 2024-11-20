@@ -1,5 +1,3 @@
-Welcome to the projeto-modelagem-elevador wiki!
-
 CC6522 - MODELAGEM DE SOFTWARE ORIENTADO A OBJETOS - PROJETO 2
 
 Membros:
