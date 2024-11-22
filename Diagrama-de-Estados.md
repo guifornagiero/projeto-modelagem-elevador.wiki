@@ -1,4 +1,5 @@
 ## Hóspede
+![image](https://github.com/user-attachments/assets/c414306e-93c1-4aa4-bbbe-8748e87a8ee2)
 
 ## Elevador
 
