@@ -1,5 +1,5 @@
 ## Hóspede
-![image](https://github.com/user-attachments/assets/c414306e-93c1-4aa4-bbbe-8748e87a8ee2)
+![image](https://github.com/user-attachments/assets/be0b87e9-2335-4322-8198-c682959220e5)
 
 ## Elevador
 
